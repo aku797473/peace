@@ -5,5 +5,5 @@ import tailwindcss from '@tailwindcss/vite';
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  base: '/fruitsweb/', // ✅ Important for GitHub Pages
+    /// ✅ Important for GitHub Pages
 });
